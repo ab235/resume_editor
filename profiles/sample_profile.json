@@ -1,0 +1,52 @@
+{
+  "personal_info": {
+    "first_name": "Aditya",
+    "last_name": "Bachina",
+    "full_name": "Aditya Bachina"
+  },
+  "contact": {
+    "email": "aditya.bachina@gmail.com",
+    "phone": "617-652-6877"
+  },
+  "address": {
+    "line1": "90 4th Street",
+    "city": "Troy",
+    "state": "NY",
+    "postal_code": "12180"
+  },
+  "links": {
+    "linkedin": "",
+    "portfolio": "https://github.com/ab235"
+  },
+  "eligibility": {
+    "over_18": true,
+    "authorized_to_work": true,
+    "requires_visa": false,
+    "convicted_felon": false
+  },
+  "experience": {
+    "total_years": 4,
+    "relevant_years": 3,
+    "current_title": "MS Computer Science Student / Junior Software Engineer",
+    "current_company": "Rensselaer Polytechnic Institute"
+  },
+  "compensation": {
+    "salary_expectation": "150000",
+    "hourly_expectation": ""
+  },
+  "education": {
+    "highest_level": "BS/MS Computer Science (in progress)",
+    "school_name": "Rensselaer Polytechnic Institute"
+  },
+  "availability": {
+    "start_date": ""
+  },
+  "demographics": {
+    "gender": "Prefer not to say",
+    "veteran_status": "Prefer not to say",
+    "disability_status": "Prefer not to say"
+  },
+  "custom": {
+    "cover_letter": "MS/BS Computer Science student at RPI with experience across public sector, enterprise, and game development teams. I leverage Python, C++, and ML tooling to ship reliable systems, automate workflows, and communicate clearly with cross-functional partners."
+  }
+}

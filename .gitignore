@@ -1,0 +1,25 @@
+# Python / Playwright
+.venv/
+venv/
+ENV/
+env/
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.playwright/
+
+# Node / Chrome extension tooling
+node_modules/
+dist/
+build/
+.parcel-cache/
+*.log
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/

@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "ATS Autofill Assistant",
+  "description": "Auto-fills common job application questions on Workday, Greenhouse, and similar sites using your saved profile.",
+  "version": "0.1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ATS Autofill Assistant"
+  },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://*.myworkdayjobs.com/*",
+    "https://*.workday.com/*",
+    "https://*.wd5.myworkdayjobs.com/*",
+    "https://boards.greenhouse.io/*",
+    "https://*.greenhouse.io/*",
+    "https://*.lever.co/*",
+    "https://*.taleo.net/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.myworkdayjobs.com/*",
+        "https://*.workday.com/*",
+        "https://*.wd5.myworkdayjobs.com/*",
+        "https://boards.greenhouse.io/*",
+        "https://*.greenhouse.io/*",
+        "https://*.lever.co/*",
+        "https://*.taleo.net/*"
+      ],
+      "js": ["questions.js", "contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}

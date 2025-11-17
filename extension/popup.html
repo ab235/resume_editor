@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ATS Autofill Assistant</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>ATS Autofill</h1>
+      <p>Paste or edit the JSON profile used to answer common application questions.</p>
+      <textarea id="profileInput" spellcheck="false"></textarea>
+      <div class="actions">
+        <button id="saveButton">Save profile</button>
+        <button id="resetButton" class="secondary">Reset to default</button>
+      </div>
+      <pre id="status"></pre>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,111 @@
+{
+  "personal_info": {
+    "first_name": "Aditya",
+    "last_name": "Bachina",
+    "full_name": "Aditya Bachina"
+  },
+  "contact": {
+    "email": "aditya.bachina@gmail.com",
+    "phone": "617-652-6877"
+  },
+  "address": {
+    "line1": "90 4th Street",
+    "city": "Troy",
+    "state": "NY",
+    "postal_code": "12180"
+  },
+  "links": {
+    "linkedin": "",
+    "portfolio": "https://github.com/ab235"
+  },
+  "eligibility": {
+    "over_18": true,
+    "authorized_to_work": true,
+    "requires_visa": false,
+    "convicted_felon": false
+  },
+  "experience": {
+    "total_years": 3,
+    "relevant_years": 3,
+    "current_title": "BS/MS Computer Science Student",
+    "current_company": "Rensselaer Polytechnic Institute"
+  },
+  "experience_history": [
+    {
+      "company": "EPAM Systems",
+      "location": "Troy, NY",
+      "title": "Junior Software Engineer",
+      "start_date": "2025-05-01",
+      "end_date": "2025-08-01",
+      "highlights": [
+        "Leveraged OpenAI's ChatGPT to extract insights from unstructured insurance documents with 90% classification accuracy.",
+        "Developed algorithms to generate/extract insurance SIC codes from low-data document sets achieving 70% accuracy.",
+        "Collaborated within a large Agile team to ship a demo product in 45 days, iterating on model performance metrics to boost accuracy by 30%."
+      ]
+    },
+    {
+      "company": "New York State Information and Technology Services",
+      "location": "Albany, NY",
+      "title": "Software Engineer Intern",
+      "start_date": "2024-05-01",
+      "end_date": "2025-05-01",
+      "highlights": [
+        "Rebuilt date-handling routines across mainframe programs to support new formatting within weeks.",
+        "Documented and commented legacy assembly code while mentoring junior teammates on MASM best practices.",
+        "Resolved production support incidents and batch failures rapidly, minimizing downtime for statewide welfare systems."
+      ]
+    },
+    {
+      "company": "Funkitron",
+      "location": "Boston, MA",
+      "title": "Game Developer / Tester",
+      "start_date": "2023-06-01",
+      "end_date": "2023-08-01",
+      "highlights": [
+        "Created an engaging 21-blitz style mobile card game including mechanics, polish, and playtesting.",
+        "Used Unity and C# to optimize game performance and eliminate bugs, doubling responsiveness.",
+        "Collaborated with a four-person team to design and deliver the project with clear communication."
+      ]
+    }
+  ],
+  "compensation": {
+    "salary_expectation": "",
+    "hourly_expectation": ""
+  },
+  "education": {
+    "highest_level": "BS/MS Computer Science (in progress)",
+    "school_name": "Rensselaer Polytechnic Institute"
+  },
+  "education_history": [
+    {
+      "institution": "Rensselaer Polytechnic Institute",
+      "location": "Troy, NY",
+      "program": "BS/MS Computer Science (Dean's List, 4 semesters)",
+      "details": [
+        "BS Computer Science, GPA 3.64, Cum Laude; MS Computer Science in progress (GPA pending).",
+        "Relevant coursework: Quantum Computing, Advanced Game AI, Database Systems, Data Structures, Algorithms, Algebraic Algorithms, Operating Systems, Linear Algebra, Differential Equations, Software Design and Documentation, Compilers and Programming Languages."
+      ],
+      "expected_graduation": "2026-05-20"
+    },
+    {
+      "institution": "Boston University Academy",
+      "location": "Boston, MA",
+      "program": "High School Diploma / Dual Enrollment",
+      "details": [
+        "Dual enrollment at Boston University; graduated Magna Cum Laude."
+      ],
+      "graduation_date": "2022-05-20"
+    }
+  ],
+  "availability": {
+    "start_date": "2026-06-01"
+  },
+  "demographics": {
+    "gender": "Prefer not to say",
+    "veteran_status": "Prefer not to say",
+    "disability_status": "Prefer not to say"
+  },
+  "custom": {
+    "cover_letter": "BS/MS Computer Science student at RPI on the Dean's List with hands-on experience at EPAM Systems, NYS ITS, and Funkitron. I build production-grade software across NLP, mainframe modernization, and Unity game development using Python, C++, C#, and MASM while collaborating in agile, research, and open-source teams."
+  }
+}
